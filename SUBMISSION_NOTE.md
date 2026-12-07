@@ -1,4 +1,4 @@
-PitchPulse: a live copilot for your Dream11 team
+PitchPulse: a live copilot for Dream11 and cricbuzz like companies.
 
 The problem: once a team locks, fans spend the match watching a rank that jumps by thousands with no explanation. They can't tell which ball hurt them, whether they can still recover, or what they missed while away, and notifications ping on every wicket, relevant or not.
 
